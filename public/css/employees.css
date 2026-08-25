@@ -1,0 +1,215 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#5277aa;
+}
+
+/* Company Header */
+
+.header{
+    background:#0e2444;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 10px;
+}
+
+.header h1{
+    font-size:35px;
+}
+
+.header p{
+    font-size:18px;
+    margin-top:5px;
+}
+
+/* Main Card */
+
+.container{
+
+    width:95%;
+
+    max-width:1200px;
+
+    margin:30px auto;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+}
+
+.container h2{
+
+    margin-bottom:20px;
+
+}
+
+/* Top Buttons */
+
+.top-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.left-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+button{
+
+    background:#0d6efd;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#0b5ed7;
+
+}
+
+/* Search */
+
+.search-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+
+}
+
+.search-bar input{
+
+    width:300px;
+
+    padding:10px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+}
+
+.search-bar select{
+
+    padding:10px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+}
+
+/* Table Card */
+
+.table-card{
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+td{
+
+    padding:12px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+tr:hover{
+
+    background:#f5f5f5;
+
+}
+
+.action-btn{
+
+    padding:7px 12px;
+
+    border:none;
+
+    border-radius:4px;
+
+    color:white;
+
+    margin-right:5px;
+
+}
+
+.view{
+
+    background:#17a2b8;
+
+}
+
+.edit{
+
+    background:#ffc107;
+
+    color:black;
+
+}
+
+.delete{
+
+    background:#dc3545;
+
+}

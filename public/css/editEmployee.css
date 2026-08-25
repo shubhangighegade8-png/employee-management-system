@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #eef3fa;
+
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+
+    width: 100%;
+
+    background: #1555a5;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 28px 20px;
+
+}
+
+.header h1 {
+
+    margin: 0;
+
+    font-size: 38px;
+
+}
+
+.header p {
+
+    margin: 10px 0 0;
+
+    font-size: 21px;
+
+}
+
+
+/* ================= CARD ================= */
+
+.card {
+
+    width: 650px;
+
+    max-width: 90%;
+
+    margin: 40px auto;
+
+    background: white;
+
+    padding: 30px 40px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+.card h2 {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    font-size: 26px;
+
+}
+
+
+/* ================= TABLE ================= */
+
+.form-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+
+.form-table td {
+
+    padding: 12px;
+
+}
+
+
+.form-table td:first-child {
+
+    width: 35%;
+
+}
+
+
+.form-table label {
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+}
+
+
+/* ================= INPUT ================= */
+
+.form-table input,
+.form-table select {
+
+    width: 100%;
+
+    padding: 11px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+
+    outline: none;
+
+}
+
+
+.form-table input:focus,
+.form-table select:focus {
+
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 5px rgba(21,101,192,0.3);
+
+}
+
+
+/* ================= BUTTON ================= */
+
+.btn {
+
+    background: #087ff5;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    margin: 5px;
+
+}
+
+
+.btn:hover {
+
+    background: #075dcc;
+
+}
+
+
+.cancel {
+
+    background: #e53935;
+
+}
+
+
+.cancel:hover {
+
+    background: #c62828;
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .card {
+
+        width: 90%;
+
+        padding: 20px;
+
+    }
+
+    .header h1 {
+
+        font-size: 28px;
+
+    }
+
+    .header p {
+
+        font-size: 17px;
+
+    }
+
+}

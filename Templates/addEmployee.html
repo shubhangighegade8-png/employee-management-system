@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+
+    <link rel="stylesheet" href="/css/addEmployee.css">
+</head>
+<body>
+
+<div class="company-header">
+    <h1>TATA Technologies Pvt. Ltd.</h1>
+    <p>Employee Management System</p>
+</div>
+
+<div class="form-container">
+
+    <h2>Add Employee</h2>
+
+    <form action="/addEmployee" method="POST">
+
+        <div class="input-group">
+            <label>Employee Name</label>
+            <input type="text" name="emp_name" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" name="email" required>
+        </div>
+
+        <div class="input-group">
+            <label>Phone Number</label>
+            <input type="text" name="phone" required>
+        </div>
+
+        <div class="input-group">
+            <label>Department</label>
+
+            <select name="department" required>
+                <option value="">Select Department</option>
+                <option>IT</option>
+                <option>HR</option>
+                <option>Finance</option>
+                <option>Sales</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Salary</label>
+            <input type="number" name="salary" required>
+        </div>
+
+        <button type="submit">Add Employee</button>
+
+        <button type="button"
+                onclick="window.location.href='/employees'"
+                class="back-btn">
+            Back
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

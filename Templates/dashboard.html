@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>TATA Technologies Pvt. Ltd.</h1>
+    <p>Employee Management System</p>
+</div>
+
+<div class="container">
+
+    <h2>Employee Dashboard</h2>
+
+    <div class="cards">
+
+        <div class="card total" onclick="showEmployee('All')">
+            <h3>Total Employees</h3>
+            <h1 id="totalEmp">0</h1>
+        </div>
+
+        <div class="card it" onclick="showEmployee('IT')">
+            <h3>IT Department</h3>
+            <h1 id="itEmp">0</h1>
+        </div>
+
+        <div class="card hr" onclick="showEmployee('HR')">
+            <h3>HR Department</h3>
+            <h1 id="hrEmp">0</h1>
+        </div>
+
+        <div class="card finance" onclick="showEmployee('Finance')">
+            <h3>Finance Department</h3>
+            <h1 id="financeEmp">0</h1>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="location.href='/addEmployee'">
+            Add Employee
+        </button>
+
+        <button onclick="location.href='/employees'">
+            Employee List
+        </button>
+
+        <button onclick="location.href='/logout'">
+            Logout
+        </button>
+
+    </div>
+
+</div>
+
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>

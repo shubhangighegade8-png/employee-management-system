@@ -1,0 +1,116 @@
+
+.company-header{
+     width:420px;          /* Same width as the form */
+    margin:40px auto 20px;
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.company-header h1{
+    margin:0;
+    font-size:35px;
+}
+
+.company-header p{
+    margin-top:8px;
+    font-size:18px;
+}
+
+/* ---------- Form ---------- */
+
+.form-container{
+
+    width:450px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+
+}
+
+.form-container h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.input-group{
+
+    margin-bottom:18px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    font-weight:bold;
+
+}
+
+.input-group input,
+.input-group select{
+
+    width:100%;
+
+    padding:10px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+    font-size:16px;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#0b5ed7;
+
+}
+
+.back-btn{
+
+    background:#6c757d;
+
+}
+
+.back-btn:hover{
+
+    background:#5a6268;
+
+}

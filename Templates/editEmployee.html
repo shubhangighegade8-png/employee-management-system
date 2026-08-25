@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Employee</title>
+
+    <link rel="stylesheet" href="/css/editEmployee.css">
+
+</head>
+
+<body>
+
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <h1>TATA Technologies Pvt. Ltd.</h1>
+
+    <p>Employee Management System</p>
+
+</header>
+
+
+<!-- ================= CARD ================= -->
+
+<div class="card">
+
+    <h2>Edit Employee</h2>
+
+
+    <form id="editForm">
+
+        <table class="form-table">
+
+
+            <tr>
+
+                <td>
+                    <label for="emp_name">Name</label>
+                </td>
+
+                <td>
+                    <input
+                        type="text"
+                        id="emp_name"
+                        required>
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    <label for="email">Email</label>
+                </td>
+
+                <td>
+                    <input
+                        type="email"
+                        id="email"
+                        required>
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    <label for="phone">Phone</label>
+                </td>
+
+                <td>
+                    <input
+                        type="text"
+                        id="phone"
+                        required>
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    <label for="department">
+                        Department
+                    </label>
+                </td>
+
+                <td>
+
+                    <select id="department">
+
+                        <option value="IT">IT</option>
+
+                        <option value="HR">HR</option>
+
+                        <option value="Finance">
+                            Finance
+                        </option>
+                    </select>
+
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    <label for="salary">Salary</label>
+                </td>
+
+                <td>
+
+                    <input
+                        type="number"
+                        id="salary"
+                        required>
+
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td colspan="2">
+
+                    <button
+                        type="submit"
+                        class="btn">
+
+                        Update Employee
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="btn cancel"
+                        onclick="window.location.href='/employees'">
+
+                        Cancel
+
+                    </button>
+
+                </td>
+
+            </tr>
+
+
+        </table>
+
+    </form>
+
+</div>
+
+
+<script src="/js/editEmployee.js"></script>
+
+</body>
+
+</html>

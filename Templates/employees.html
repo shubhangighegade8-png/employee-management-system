@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/employees.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>TATA Technologies Pvt. Ltd.</h1>
+    <p>Employee Management System</p>
+</div>
+
+<div class="container">
+
+<h2>Employee List</h2>
+
+<div class="top-bar">
+
+<div class="left-buttons">
+
+<button onclick="addEmployee()">Add Employee</button>
+
+<button onclick="exportExcel()">Export Excel</button>
+
+</div>
+
+</div>
+
+<div class="search-bar">
+
+<div>
+<input type="text" id="search" placeholder="Search Employee/department">
+<button onclick="searchEmployee()">Search</button>
+</div>
+
+<div>
+<select id="department">
+<option>All</option>
+<option>IT</option>
+<option>HR</option>
+<option>Finance</option>
+<option>Sales</option>
+</select>
+
+<button onclick="filterDepartment()">select</button>
+
+</div>
+
+</div>
+
+<div class="table-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>#</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Department</th>
+<th>Salary</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="employeeTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+<script src="/js/employees.js"></script>
+</body>
+</html>
